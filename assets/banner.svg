@@ -45,7 +45,8 @@
   </g>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text class="fade d1" x="60" y="105" font-size="48" font-weight="700" fill="url(#txt)">Hi, I'm Lara <tspan class="wave">👋</tspan></text>
-    <text class="fade d2" x="62" y="150" font-size="22" fill="#ffd6e7">Computer Engineering student · Birzeit University 🇵🇸</text>
+    <text class="fade d2" x="62" y="150" font-size="22" fill="#ffd6e7">Computer Engineering student · Birzeit University</text>
+    <g transform="translate(588,134)"><g class="fade d2"><rect width="30" height="5" fill="#000"/><rect y="5" width="30" height="5" fill="#fff"/><rect y="10" width="30" height="5" fill="#149954"/><path d="M0 0 L10 7.5 L0 15 Z" fill="#e4312b"/></g></g>
     <text class="fade d3" x="62" y="190" font-size="18" fill="#cdbdf5" font-family="Consolas, Menlo, monospace">&lt; hardware · systems · security · AI /&gt;</text>
   </g>
 </svg>

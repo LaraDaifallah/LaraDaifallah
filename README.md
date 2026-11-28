@@ -14,7 +14,7 @@
 
 ## 🌸 About me
 
-- 🎓 4th-year **Computer Engineering** student at **Birzeit University** 🇵🇸
+- 🎓 4th-year **Computer Engineering** student at **Birzeit University** <img src="assets/ps-flag.svg" height="12" alt="Palestine">
 - 🧩 I love solving problems through code, from logic gates all the way up to apps
 - 🤖 Currently most curious about **Artificial Intelligence**
 - 👩‍💻 Member of the **Google Developer Groups** club, learning and building with other developers
