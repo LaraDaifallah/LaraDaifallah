@@ -60,13 +60,61 @@ My work spans hardware and software: digital design in Verilog, embedded systems
 
 ### Selected projects
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Junior Astronaut](https://github.com/LaraDaifallah/junior-astronaut-mars-mission) | Bilingual 3D game that trains children for a Mars mission using live NASA data | JavaScript, Three.js |
-| [SecureVault](https://github.com/LaraDaifallah/SecureVault-Encrypted-File-Sharing) | Encrypted file sharing over an untrusted server; AES-GCM, X25519 and Ed25519 implemented from scratch | Python |
-| [Micromouse](https://github.com/LaraDaifallah/maze-solver-micromouse) | Autonomous maze-solving robot with floodfill planning and PID motor control | C++, ESP32 |
-| [Pipelined Processor](https://github.com/LaraDaifallah/Verilog-32bit-Pipelined-Processor) | 32-bit five-stage CPU with forwarding, hazard detection and a custom ISA | Verilog |
-| [HealthPlus](https://github.com/LaraDaifallah/HealthPlus-Management-System) | Medical supply management system with role-based portals | Java, JavaFX, MySQL |
-| [Travel Planner](https://github.com/LaraDaifallah/travel-planner-android-app) | Android app for browsing and booking trips, with an admin panel | Android, Java, SQLite |
-| [CPU Scheduler](https://github.com/LaraDaifallah/Python-CPU-Scheduler-Deadlock-Detection) | Priority and Round Robin scheduling simulator with deadlock detection and recovery | Python |
-| [Text-to-Audio Codec](https://github.com/LaraDaifallah/DSP-Text-to-Audio-Encoding-Decoding) | Encodes text as multi-tone audio and decodes it with FFT and filter banks | Python, NumPy, SciPy |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/junior-astronaut-mars-mission"><img src="assets/projects/junior-astronaut.jpg" alt="Junior Astronaut" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/junior-astronaut-mars-mission">Junior Astronaut</a></h4>
+      <p>Bilingual 3D game that trains children for a Mars mission using live NASA data. 7th place in Palestine, NASA Space Apps 2026.</p>
+      <sub>JavaScript · Three.js</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/SecureVault-Encrypted-File-Sharing"><img src="assets/projects/securevault.jpg" alt="SecureVault" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/SecureVault-Encrypted-File-Sharing">SecureVault</a></h4>
+      <p>Encrypted file sharing over an untrusted server, with AES-GCM, X25519 and Ed25519 implemented from scratch.</p>
+      <sub>Python · Cryptography</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/maze-solver-micromouse"><img src="assets/projects/micromouse.jpg" alt="Micromouse" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/maze-solver-micromouse">Micromouse</a></h4>
+      <p>Autonomous robot that maps a maze, plans the shortest path with floodfill, and runs it with PID control.</p>
+      <sub>C++ · ESP32</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/Verilog-32bit-Pipelined-Processor"><img src="assets/projects/pipelined-processor.jpg" alt="Pipelined Processor" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/Verilog-32bit-Pipelined-Processor">Pipelined Processor</a></h4>
+      <p>32-bit five-stage CPU with forwarding, hazard detection, flushing and a custom instruction set.</p>
+      <sub>Verilog</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/HealthPlus-Management-System"><img src="assets/projects/healthplus.jpg" alt="HealthPlus" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/HealthPlus-Management-System">HealthPlus</a></h4>
+      <p>Medical supply management system with admin, employee and client portals over a 15-table database.</p>
+      <sub>Java · JavaFX · MySQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/travel-planner-android-app"><img src="assets/projects/travel-planner.jpg" alt="Travel Planner" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/travel-planner-android-app">Travel Planner</a></h4>
+      <p>Android app for browsing, saving and booking trips, with a full admin panel.</p>
+      <sub>Android · Java · SQLite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/Python-CPU-Scheduler-Deadlock-Detection"><img src="assets/projects/cpu-scheduler.jpg" alt="CPU Scheduler" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/Python-CPU-Scheduler-Deadlock-Detection">CPU Scheduler</a></h4>
+      <p>Priority and Round Robin scheduling simulator with aging, deadlock detection and recovery.</p>
+      <sub>Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LaraDaifallah/DSP-Text-to-Audio-Encoding-Decoding"><img src="assets/projects/dsp-codec.jpg" alt="Text-to-Audio Codec" width="100%"></a>
+      <h4><a href="https://github.com/LaraDaifallah/DSP-Text-to-Audio-Encoding-Decoding">Text-to-Audio Codec</a></h4>
+      <p>Encodes text as multi-tone audio and decodes it back with FFT and a resonator filter bank.</p>
+      <sub>Python · NumPy · SciPy</sub>
+    </td>
+  </tr>
+</table>
